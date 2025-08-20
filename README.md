@@ -80,7 +80,7 @@ Processo concluído.
 ## ⚠️ Restrições
 
 * O padrão deve conter **somente dígitos ou `?`**.
-* Máximo de **7 caracteres `?`** permitidos (evita alto custo de processamento).
+* Máximo de **6 caracteres `?`** permitidos (evita alto custo de processamento).
 * Saída gravada em `cpfs_validos.txt` no mesmo diretório do script.
 
 ---
